@@ -1,0 +1,29 @@
+# Credenciales y entorno local
+.env
+.env.local
+*.env
+!.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+
+# Logs, descargas y staging (no subir Excels ni CSV intermedios)
+logs/
+descargas/
+staging_csv/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Distribución
+*.egg-info/
+dist/
+build/

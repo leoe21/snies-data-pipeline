@@ -1,0 +1,19 @@
+# SNIES Data Pipeline - Dependencias
+# Python 3.10+
+
+# Variables de entorno (.env)
+python-dotenv>=1.0.0
+
+# Web scraping y descargas
+requests>=2.28.0
+beautifulsoup4>=4.11.0
+
+# Base de datos
+psycopg2-binary>=2.9.0
+sqlalchemy>=2.0.0
+alembic>=1.13.0
+
+# Excel y transformación
+pandas>=2.0.0
+openpyxl>=3.1.0
+pyxlsb>=1.0.10

@@ -1,0 +1,425 @@
+{
+  "year": 2024,
+  "sheet": "matriculados",
+  "source_csv": "D:\\OneDrive\\Desktop\\Contratista - Centro Posgrados\\week 6\\snies-data-pipeline\\staging_csv\\metadatos_bases_consolidadas\\2024_metadatos_bases_consolidadas__matriculados.csv",
+  "header": {
+    "nombre_de_la_base_de_datos": "ESTUDIANTES MATRICULADOS EN INSTITUCIONES DE EDUCACIÓN SUPERIOR - COLOMBIA",
+    "definicion": "Estudiantes de todas las cohorte en todos los programas académicos en educación Superior",
+    "elaborado_por": "Grupo de Análisis y Monitoreo de la Información - Subdirección de Desarrollo Sectorial de la E.S.",
+    "fecha": "Corte estadístico año 2024 - Mayo de 2025"
+  },
+  "fields": [
+    {
+      "raw_name": "CÓDIGO DE LA INSTITUCIÓN",
+      "canonical_name": "codigo_de_la_institucion",
+      "data_type": "",
+      "description": "",
+      "domain": "",
+      "raw_variants": [
+        "CÓDIGO DE LA INSTITUCIÓN"
+      ]
+    },
+    {
+      "raw_name": "IES PADRE",
+      "canonical_name": "ies_padre",
+      "data_type": "",
+      "description": "",
+      "domain": "",
+      "raw_variants": [
+        "IES PADRE",
+        "IES_PADRE"
+      ]
+    },
+    {
+      "raw_name": "INSTITUCIÓN DE EDUCACIÓN SUPERIOR (IES)",
+      "canonical_name": "institucion_de_educacion_superior_ies",
+      "data_type": "",
+      "description": "",
+      "domain": "",
+      "raw_variants": [
+        "INSTITUCIÓN DE EDUCACIÓN SUPERIOR (IES)"
+      ]
+    },
+    {
+      "raw_name": "TIPO IES",
+      "canonical_name": "tipo_ies",
+      "data_type": "",
+      "description": "",
+      "domain": "",
+      "raw_variants": [
+        "TIPO IES"
+      ]
+    },
+    {
+      "raw_name": "ID SECTOR IES",
+      "canonical_name": "id_sector_ies",
+      "data_type": "",
+      "description": "",
+      "domain": "",
+      "raw_variants": [
+        "ID SECTOR IES"
+      ]
+    },
+    {
+      "raw_name": "SECTOR IES",
+      "canonical_name": "sector_ies",
+      "data_type": "",
+      "description": "",
+      "domain": "",
+      "raw_variants": [
+        "SECTOR IES"
+      ]
+    },
+    {
+      "raw_name": "ID CARÁCTER IES",
+      "canonical_name": "id_caracter_ies",
+      "data_type": "",
+      "description": "",
+      "domain": "",
+      "raw_variants": [
+        "ID CARÁCTER IES"
+      ]
+    },
+    {
+      "raw_name": "CARÁCTER IES",
+      "canonical_name": "caracter_ies",
+      "data_type": "",
+      "description": "",
+      "domain": "",
+      "raw_variants": [
+        "CARACTER IES",
+        "CARÁCTER IES"
+      ]
+    },
+    {
+      "raw_name": "CÓDIGO DEL DEPARTAMENTO (IES)",
+      "canonical_name": "codigo_del_departamento_ies",
+      "data_type": "",
+      "description": "",
+      "domain": "",
+      "raw_variants": [
+        "CÓDIGO DEL DEPARTAMENTO (IES)"
+      ]
+    },
+    {
+      "raw_name": "DEPARTAMENTO DE DOMICILIO DE LA IES",
+      "canonical_name": "departamento_de_domicilio_de_la_ies",
+      "data_type": "",
+      "description": "",
+      "domain": "",
+      "raw_variants": [
+        "DEPARTAMENTO DE DOMICILIO DE LA IES"
+      ]
+    },
+    {
+      "raw_name": "CÓDIGO DEL MUNICIPIO IES",
+      "canonical_name": "codigo_del_municipio_ies",
+      "data_type": "",
+      "description": "",
+      "domain": "",
+      "raw_variants": [
+        "CÓDIGO DEL MUNICIPIO IES"
+      ]
+    },
+    {
+      "raw_name": "MUNICIPIO DE DOMICILIO DE LA IES",
+      "canonical_name": "municipio_de_domicilio_de_la_ies",
+      "data_type": "",
+      "description": "",
+      "domain": "",
+      "raw_variants": [
+        "MUNICIPIO DE DOMICILIO DE LA IES"
+      ]
+    },
+    {
+      "raw_name": "IES ACREDITADA",
+      "canonical_name": "ies_acreditada",
+      "data_type": "",
+      "description": "",
+      "domain": "",
+      "raw_variants": [
+        "IES ACREDITADA"
+      ]
+    },
+    {
+      "raw_name": "CÓDIGO SNIES DEL PROGRAMA",
+      "canonical_name": "codigo_snies_del_programa",
+      "data_type": "",
+      "description": "",
+      "domain": "",
+      "raw_variants": [
+        "CÓDIGO SNIES DEL PROGRAMA"
+      ]
+    },
+    {
+      "raw_name": "PROGRAMA ACADÉMICO",
+      "canonical_name": "programa_academico",
+      "data_type": "",
+      "description": "",
+      "domain": "",
+      "raw_variants": [
+        "PROGRAMA ACADÉMICO"
+      ]
+    },
+    {
+      "raw_name": "PROGRAMA ACREDITADO",
+      "canonical_name": "programa_acreditado",
+      "data_type": "",
+      "description": "",
+      "domain": "",
+      "raw_variants": [
+        "PROGRAMA ACREDITADO"
+      ]
+    },
+    {
+      "raw_name": "ID NIVEL ACADÉMICO",
+      "canonical_name": "id_nivel_academico",
+      "data_type": "",
+      "description": "",
+      "domain": "",
+      "raw_variants": [
+        "ID NIVEL ACADÉMICO"
+      ]
+    },
+    {
+      "raw_name": "NIVEL ACADÉMICO",
+      "canonical_name": "nivel_academico",
+      "data_type": "",
+      "description": "",
+      "domain": "",
+      "raw_variants": [
+        "NIVEL ACADÉMICO"
+      ]
+    },
+    {
+      "raw_name": "ID NIVEL DE FORMACIÓN",
+      "canonical_name": "id_nivel_de_formacion",
+      "data_type": "",
+      "description": "",
+      "domain": "",
+      "raw_variants": [
+        "ID NIVEL DE FORMACIÓN"
+      ]
+    },
+    {
+      "raw_name": "NIVEL DE FORMACIÓN",
+      "canonical_name": "nivel_de_formacion",
+      "data_type": "",
+      "description": "",
+      "domain": "",
+      "raw_variants": [
+        "NIVEL DE FORMACIÓN"
+      ]
+    },
+    {
+      "raw_name": "ID MODALIDAD",
+      "canonical_name": "id_modalidad",
+      "data_type": "",
+      "description": "",
+      "domain": "",
+      "raw_variants": [
+        "ID MODALIDAD"
+      ]
+    },
+    {
+      "raw_name": "MODALIDAD",
+      "canonical_name": "modalidad",
+      "data_type": "",
+      "description": "",
+      "domain": "",
+      "raw_variants": [
+        "MODALIDAD"
+      ]
+    },
+    {
+      "raw_name": "ID ÁREA",
+      "canonical_name": "id_area",
+      "data_type": "",
+      "description": "",
+      "domain": "",
+      "raw_variants": [
+        "ID ÁREA"
+      ]
+    },
+    {
+      "raw_name": "ÁREA DE CONOCIMIENTO",
+      "canonical_name": "area_de_conocimiento",
+      "data_type": "",
+      "description": "",
+      "domain": "",
+      "raw_variants": [
+        "ÁREA DE CONOCIMIENTO"
+      ]
+    },
+    {
+      "raw_name": "ID NÚCLEO",
+      "canonical_name": "id_nucleo",
+      "data_type": "",
+      "description": "",
+      "domain": "",
+      "raw_variants": [
+        "ID NÚCLEO"
+      ]
+    },
+    {
+      "raw_name": "NÚCLEO BÁSICO DEL CONOCIMIENTO (NBC)",
+      "canonical_name": "nucleo_basico_del_conocimiento_nbc",
+      "data_type": "",
+      "description": "",
+      "domain": "",
+      "raw_variants": [
+        "NÚCLEO BÁSICO DEL CONOCIMIENTO (NBC)"
+      ]
+    },
+    {
+      "raw_name": "ID CINE CAMPO AMPLIO",
+      "canonical_name": "id_cine_campo_amplio",
+      "data_type": "",
+      "description": "",
+      "domain": "",
+      "raw_variants": [
+        "ID CINE CAMPO AMPLIO"
+      ]
+    },
+    {
+      "raw_name": "DESC CINE CAMPO AMPLIO",
+      "canonical_name": "desc_cine_campo_amplio",
+      "data_type": "",
+      "description": "",
+      "domain": "",
+      "raw_variants": [
+        "DESC CINE CAMPO AMPLIO"
+      ]
+    },
+    {
+      "raw_name": "ID CINE CAMPO ESPECIFICO",
+      "canonical_name": "id_cine_campo_especifico",
+      "data_type": "",
+      "description": "",
+      "domain": "",
+      "raw_variants": [
+        "ID CINE CAMPO ESPECIFICO"
+      ]
+    },
+    {
+      "raw_name": "DESC CINE CAMPO ESPECIFICO",
+      "canonical_name": "desc_cine_campo_especifico",
+      "data_type": "",
+      "description": "",
+      "domain": "",
+      "raw_variants": [
+        "DESC CINE CAMPO ESPECIFICO"
+      ]
+    },
+    {
+      "raw_name": "ID CINE CAMPO DETALLADO",
+      "canonical_name": "id_cine_campo_detallado",
+      "data_type": "",
+      "description": "",
+      "domain": "",
+      "raw_variants": [
+        "ID CINE CAMPO DETALLADO"
+      ]
+    },
+    {
+      "raw_name": "DESC CINE CAMPO DETALLADO",
+      "canonical_name": "desc_cine_campo_detallado",
+      "data_type": "",
+      "description": "",
+      "domain": "",
+      "raw_variants": [
+        "DESC CINE CAMPO DETALLADO"
+      ]
+    },
+    {
+      "raw_name": "CÓDIGO DEL DEPARTAMENTO (PROGRAMA)",
+      "canonical_name": "codigo_del_departamento_programa",
+      "data_type": "",
+      "description": "",
+      "domain": "",
+      "raw_variants": [
+        "CÓDIGO DEL DEPARTAMENTO (PROGRAMA)"
+      ]
+    },
+    {
+      "raw_name": "DEPARTAMENTO DE OFERTA DEL PROGRAMA",
+      "canonical_name": "departamento_de_oferta_del_programa",
+      "data_type": "",
+      "description": "",
+      "domain": "",
+      "raw_variants": [
+        "DEPARTAMENTO DE OFERTA DEL PROGRAMA"
+      ]
+    },
+    {
+      "raw_name": "CÓDIGO DEL MUNICIPIO (PROGRAMA)",
+      "canonical_name": "codigo_del_municipio_programa",
+      "data_type": "",
+      "description": "",
+      "domain": "",
+      "raw_variants": [
+        "CÓDIGO DEL MUNICIPIO (PROGRAMA)"
+      ]
+    },
+    {
+      "raw_name": "MUNICIPIO DE OFERTA DEL PROGRAMA",
+      "canonical_name": "municipio_de_oferta_del_programa",
+      "data_type": "",
+      "description": "",
+      "domain": "",
+      "raw_variants": [
+        "MUNICIPIO DE OFERTA DEL PROGRAMA"
+      ]
+    },
+    {
+      "raw_name": "ID SEXO",
+      "canonical_name": "id_sexo",
+      "data_type": "",
+      "description": "",
+      "domain": "",
+      "raw_variants": [
+        "ID SEXO"
+      ]
+    },
+    {
+      "raw_name": "SEXO",
+      "canonical_name": "sexo",
+      "data_type": "",
+      "description": "",
+      "domain": "",
+      "raw_variants": [
+        "SEXO"
+      ]
+    },
+    {
+      "raw_name": "AÑO",
+      "canonical_name": "ano",
+      "data_type": "",
+      "description": "",
+      "domain": "",
+      "raw_variants": [
+        "AÑO"
+      ]
+    },
+    {
+      "raw_name": "SEMESTRE",
+      "canonical_name": "semestre",
+      "data_type": "",
+      "description": "",
+      "domain": "",
+      "raw_variants": [
+        "SEMESTRE"
+      ]
+    },
+    {
+      "raw_name": "MATRICULADOS",
+      "canonical_name": "matriculados",
+      "data_type": "",
+      "description": "",
+      "domain": "",
+      "raw_variants": [
+        "MATRICULADOS"
+      ]
+    }
+  ]
+}

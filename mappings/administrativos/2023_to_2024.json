@@ -1,0 +1,232 @@
+{
+  "dataset_sheet": "administrativos",
+  "old_year": 2023,
+  "new_year": 2024,
+  "min_score_auto": 0.88,
+  "min_score_keep": 0.7,
+  "mapping": {
+    "CÓDIGO DE LA INSTITUCIÓN": "CÓDIGO DE LA INSTITUCIÓN",
+    "IES PADRE": "IES PADRE",
+    "INSTITUCIÓN DE EDUCACIÓN SUPERIOR (IES)": "INSTITUCIÓN DE EDUCACIÓN SUPERIOR (IES)",
+    "TIPO IES": "TIPO IES",
+    "ID SECTOR IES": "ID SECTOR IES",
+    "SECTOR IES": "SECTOR IES",
+    "ID CARÁCTER IES": "ID CARÁCTER IES",
+    "CARÁCTER IES": "CARÁCTER IES",
+    "CÓDIGO DEL DEPARTAMENTO (IES)": "CÓDIGO DEL DEPARTAMENTO (IES)",
+    "DEPARTAMENTO DE DOMICILIO DE LA IES": "DEPARTAMENTO DE DOMICILIO DE LA IES",
+    "CÓDIGO DEL MUNICIPIO (IES)": "CÓDIGO DEL MUNICIPIO (IES)",
+    "MUNICIPIO DE DOMICILIO DE LA IES": "MUNICIPIO DE DOMICILIO DE LA IES",
+    "IES ACREDITADA": "IES ACREDITADA",
+    "AÑO": "AÑO",
+    "SEMESTRE": "SEMESTRE",
+    "AUXILIAR": "AUXILIAR",
+    "TÉCNICO": "TÉCNICO",
+    "PROFESIONAL": "PROFESIONAL",
+    "DIRECTIVO": "DIRECTIVO",
+    "TOTAL": "TOTAL"
+  },
+  "candidates": [
+    {
+      "old_raw_name": "CÓDIGO DE LA INSTITUCIÓN",
+      "new_raw_name": "CÓDIGO DE LA INSTITUCIÓN",
+      "score": 1.0,
+      "score_description": 1.0,
+      "score_domain": 1.0,
+      "score_type": 1.0,
+      "score_name": 1.0,
+      "needs_review": false
+    },
+    {
+      "old_raw_name": "IES PADRE",
+      "new_raw_name": "IES PADRE",
+      "score": 1.0,
+      "score_description": 1.0,
+      "score_domain": 1.0,
+      "score_type": 1.0,
+      "score_name": 1.0,
+      "needs_review": false
+    },
+    {
+      "old_raw_name": "INSTITUCIÓN DE EDUCACIÓN SUPERIOR (IES)",
+      "new_raw_name": "INSTITUCIÓN DE EDUCACIÓN SUPERIOR (IES)",
+      "score": 1.0,
+      "score_description": 1.0,
+      "score_domain": 1.0,
+      "score_type": 1.0,
+      "score_name": 1.0,
+      "needs_review": false
+    },
+    {
+      "old_raw_name": "TIPO IES",
+      "new_raw_name": "TIPO IES",
+      "score": 1.0,
+      "score_description": 1.0,
+      "score_domain": 1.0,
+      "score_type": 1.0,
+      "score_name": 1.0,
+      "needs_review": false
+    },
+    {
+      "old_raw_name": "ID SECTOR IES",
+      "new_raw_name": "ID SECTOR IES",
+      "score": 1.0,
+      "score_description": 1.0,
+      "score_domain": 1.0,
+      "score_type": 1.0,
+      "score_name": 1.0,
+      "needs_review": false
+    },
+    {
+      "old_raw_name": "SECTOR IES",
+      "new_raw_name": "SECTOR IES",
+      "score": 1.0,
+      "score_description": 1.0,
+      "score_domain": 1.0,
+      "score_type": 1.0,
+      "score_name": 1.0,
+      "needs_review": false
+    },
+    {
+      "old_raw_name": "ID CARÁCTER IES",
+      "new_raw_name": "ID CARÁCTER IES",
+      "score": 1.0,
+      "score_description": 1.0,
+      "score_domain": 1.0,
+      "score_type": 1.0,
+      "score_name": 1.0,
+      "needs_review": false
+    },
+    {
+      "old_raw_name": "CARÁCTER IES",
+      "new_raw_name": "CARÁCTER IES",
+      "score": 1.0,
+      "score_description": 1.0,
+      "score_domain": 1.0,
+      "score_type": 1.0,
+      "score_name": 1.0,
+      "needs_review": false
+    },
+    {
+      "old_raw_name": "CÓDIGO DEL DEPARTAMENTO (IES)",
+      "new_raw_name": "CÓDIGO DEL DEPARTAMENTO (IES)",
+      "score": 1.0,
+      "score_description": 1.0,
+      "score_domain": 1.0,
+      "score_type": 1.0,
+      "score_name": 1.0,
+      "needs_review": false
+    },
+    {
+      "old_raw_name": "DEPARTAMENTO DE DOMICILIO DE LA IES",
+      "new_raw_name": "DEPARTAMENTO DE DOMICILIO DE LA IES",
+      "score": 1.0,
+      "score_description": 1.0,
+      "score_domain": 1.0,
+      "score_type": 1.0,
+      "score_name": 1.0,
+      "needs_review": false
+    },
+    {
+      "old_raw_name": "CÓDIGO DEL MUNICIPIO (IES)",
+      "new_raw_name": "CÓDIGO DEL MUNICIPIO (IES)",
+      "score": 1.0,
+      "score_description": 1.0,
+      "score_domain": 1.0,
+      "score_type": 1.0,
+      "score_name": 1.0,
+      "needs_review": false
+    },
+    {
+      "old_raw_name": "MUNICIPIO DE DOMICILIO DE LA IES",
+      "new_raw_name": "MUNICIPIO DE DOMICILIO DE LA IES",
+      "score": 1.0,
+      "score_description": 1.0,
+      "score_domain": 1.0,
+      "score_type": 1.0,
+      "score_name": 1.0,
+      "needs_review": false
+    },
+    {
+      "old_raw_name": "IES ACREDITADA",
+      "new_raw_name": "IES ACREDITADA",
+      "score": 1.0,
+      "score_description": 1.0,
+      "score_domain": 1.0,
+      "score_type": 1.0,
+      "score_name": 1.0,
+      "needs_review": false
+    },
+    {
+      "old_raw_name": "AÑO",
+      "new_raw_name": "AÑO",
+      "score": 1.0,
+      "score_description": 1.0,
+      "score_domain": 1.0,
+      "score_type": 1.0,
+      "score_name": 1.0,
+      "needs_review": false
+    },
+    {
+      "old_raw_name": "SEMESTRE",
+      "new_raw_name": "SEMESTRE",
+      "score": 1.0,
+      "score_description": 1.0,
+      "score_domain": 1.0,
+      "score_type": 1.0,
+      "score_name": 1.0,
+      "needs_review": false
+    },
+    {
+      "old_raw_name": "AUXILIAR",
+      "new_raw_name": "AUXILIAR",
+      "score": 1.0,
+      "score_description": 1.0,
+      "score_domain": 1.0,
+      "score_type": 1.0,
+      "score_name": 1.0,
+      "needs_review": false
+    },
+    {
+      "old_raw_name": "TÉCNICO",
+      "new_raw_name": "TÉCNICO",
+      "score": 1.0,
+      "score_description": 1.0,
+      "score_domain": 1.0,
+      "score_type": 1.0,
+      "score_name": 1.0,
+      "needs_review": false
+    },
+    {
+      "old_raw_name": "PROFESIONAL",
+      "new_raw_name": "PROFESIONAL",
+      "score": 1.0,
+      "score_description": 1.0,
+      "score_domain": 1.0,
+      "score_type": 1.0,
+      "score_name": 1.0,
+      "needs_review": false
+    },
+    {
+      "old_raw_name": "DIRECTIVO",
+      "new_raw_name": "DIRECTIVO",
+      "score": 1.0,
+      "score_description": 1.0,
+      "score_domain": 1.0,
+      "score_type": 1.0,
+      "score_name": 1.0,
+      "needs_review": false
+    },
+    {
+      "old_raw_name": "TOTAL",
+      "new_raw_name": "TOTAL",
+      "score": 1.0,
+      "score_description": 1.0,
+      "score_domain": 1.0,
+      "score_type": 1.0,
+      "score_name": 1.0,
+      "needs_review": false
+    }
+  ],
+  "unmatched_old": []
+}

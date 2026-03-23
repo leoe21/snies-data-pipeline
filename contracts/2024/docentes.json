@@ -1,0 +1,256 @@
+{
+  "year": 2024,
+  "sheet": "docentes",
+  "source_csv": "D:\\OneDrive\\Desktop\\Contratista - Centro Posgrados\\week 6\\snies-data-pipeline\\staging_csv\\metadatos_bases_consolidadas\\2024_metadatos_bases_consolidadas__docentes.csv",
+  "header": {
+    "nombre_de_la_base_de_datos": "DOCENTES EN INSTITUCIONES DE EDUCACIÓN SUPERIOR - COLOMBIA",
+    "definicion": "Persona natural que orienta el proceso de formación, enseñanza y aprendizaje de los estudiantes, acorde con el proyecto educativo institucional y las expectativas sociales, culturales, éticas y morales de la sociedad.",
+    "elaborado_por": "Grupo de Análisis y Monitoreo de la Información - Subdirección de Desarrollo Sectorial de la E.S.",
+    "fecha": "Corte estadístico año 2024 - Mayo de 2025"
+  },
+  "fields": [
+    {
+      "raw_name": "CÓDIGO DE LA INSTITUCIÓN",
+      "canonical_name": "codigo_de_la_institucion",
+      "data_type": "",
+      "description": "",
+      "domain": "",
+      "raw_variants": [
+        "CÓDIGO DE LA INSTITUCIÓN"
+      ]
+    },
+    {
+      "raw_name": "IES PADRE",
+      "canonical_name": "ies_padre",
+      "data_type": "",
+      "description": "",
+      "domain": "",
+      "raw_variants": [
+        "IES PADRE",
+        "IES_PADRE"
+      ]
+    },
+    {
+      "raw_name": "INSTITUCIÓN DE EDUCACIÓN SUPERIOR (IES)",
+      "canonical_name": "institucion_de_educacion_superior_ies",
+      "data_type": "",
+      "description": "",
+      "domain": "",
+      "raw_variants": [
+        "INSTITUCIÓN DE EDUCACIÓN SUPERIOR (IES)"
+      ]
+    },
+    {
+      "raw_name": "TIPO IES",
+      "canonical_name": "tipo_ies",
+      "data_type": "",
+      "description": "",
+      "domain": "",
+      "raw_variants": [
+        "TIPO IES"
+      ]
+    },
+    {
+      "raw_name": "ID SECTOR IES",
+      "canonical_name": "id_sector_ies",
+      "data_type": "",
+      "description": "",
+      "domain": "",
+      "raw_variants": [
+        "ID SECTOR IES"
+      ]
+    },
+    {
+      "raw_name": "SECTOR IES",
+      "canonical_name": "sector_ies",
+      "data_type": "",
+      "description": "",
+      "domain": "",
+      "raw_variants": [
+        "SECTOR IES"
+      ]
+    },
+    {
+      "raw_name": "ID CARÁCTER IES",
+      "canonical_name": "id_caracter_ies",
+      "data_type": "",
+      "description": "",
+      "domain": "",
+      "raw_variants": [
+        "ID CARÁCTER IES"
+      ]
+    },
+    {
+      "raw_name": "CARÁCTER IES",
+      "canonical_name": "caracter_ies",
+      "data_type": "",
+      "description": "",
+      "domain": "",
+      "raw_variants": [
+        "CARACTER IES",
+        "CARÁCTER IES"
+      ]
+    },
+    {
+      "raw_name": "CÓDIGO DEL DEPARTAMENTO (IES)",
+      "canonical_name": "codigo_del_departamento_ies",
+      "data_type": "",
+      "description": "",
+      "domain": "",
+      "raw_variants": [
+        "CÓDIGO DEL DEPARTAMENTO (IES)"
+      ]
+    },
+    {
+      "raw_name": "DEPARTAMENTO DE DOMICILIO DE LA IES",
+      "canonical_name": "departamento_de_domicilio_de_la_ies",
+      "data_type": "",
+      "description": "",
+      "domain": "",
+      "raw_variants": [
+        "DEPARTAMENTO DE DOMICILIO DE LA IES"
+      ]
+    },
+    {
+      "raw_name": "CÓDIGO DEL MUNICIPIO IES",
+      "canonical_name": "codigo_del_municipio_ies",
+      "data_type": "",
+      "description": "",
+      "domain": "",
+      "raw_variants": [
+        "CÓDIGO DEL MUNICIPIO IES"
+      ]
+    },
+    {
+      "raw_name": "MUNICIPIO DE DOMICILIO DE LA IES",
+      "canonical_name": "municipio_de_domicilio_de_la_ies",
+      "data_type": "",
+      "description": "",
+      "domain": "",
+      "raw_variants": [
+        "MUNICIPIO DE DOMICILIO DE LA IES"
+      ]
+    },
+    {
+      "raw_name": "IES ACREDITADA",
+      "canonical_name": "ies_acreditada",
+      "data_type": "",
+      "description": "",
+      "domain": "",
+      "raw_variants": [
+        "IES ACREDITADA"
+      ]
+    },
+    {
+      "raw_name": "ID SEXO",
+      "canonical_name": "id_sexo",
+      "data_type": "",
+      "description": "",
+      "domain": "",
+      "raw_variants": [
+        "ID SEXO"
+      ]
+    },
+    {
+      "raw_name": "SEXO DEL DOCENTE",
+      "canonical_name": "sexo_del_docente",
+      "data_type": "",
+      "description": "",
+      "domain": "",
+      "raw_variants": [
+        "SEXO DEL DOCENTE"
+      ]
+    },
+    {
+      "raw_name": "ID MÁXIMO NIVEL DE FORMACIÓN DEL DOCENTE",
+      "canonical_name": "id_maximo_nivel_de_formacion_del_docente",
+      "data_type": "",
+      "description": "",
+      "domain": "",
+      "raw_variants": [
+        "ID MÁXIMO NIVEL DE FORMACIÓN DEL DOCENTE"
+      ]
+    },
+    {
+      "raw_name": "MÁXIMO NIVEL DE FORMACIÓN DEL DOCENTE",
+      "canonical_name": "maximo_nivel_de_formacion_del_docente",
+      "data_type": "",
+      "description": "",
+      "domain": "",
+      "raw_variants": [
+        "MÁXIMO NIVEL \nDE FORMACIÓN\nDEL DOCENTE",
+        "MÁXIMO NIVEL DE FORMACIÓN DEL DOCENTE"
+      ]
+    },
+    {
+      "raw_name": "ID TIEMPO DE DEDICACIÓN",
+      "canonical_name": "id_tiempo_de_dedicacion",
+      "data_type": "",
+      "description": "",
+      "domain": "",
+      "raw_variants": [
+        "ID TIEMPO DE DEDICACIÓN"
+      ]
+    },
+    {
+      "raw_name": "TIEMPO DE DEDICACIÓN\nDEL DOCENTE",
+      "canonical_name": "tiempo_de_dedicacion_del_docente",
+      "data_type": "",
+      "description": "",
+      "domain": "",
+      "raw_variants": [
+        "TIEMPO DE DEDICACIÓN\nDEL DOCENTE"
+      ]
+    },
+    {
+      "raw_name": "ID TIPO DE CONTRATO",
+      "canonical_name": "id_tipo_de_contrato",
+      "data_type": "",
+      "description": "",
+      "domain": "",
+      "raw_variants": [
+        "ID TIPO DE CONTRATO"
+      ]
+    },
+    {
+      "raw_name": "TIPO DE CONTRATO\nDEL DOCENTE",
+      "canonical_name": "tipo_de_contrato_del_docente",
+      "data_type": "",
+      "description": "",
+      "domain": "",
+      "raw_variants": [
+        "TIPO DE CONTRATO\nDEL DOCENTE"
+      ]
+    },
+    {
+      "raw_name": "AÑO",
+      "canonical_name": "ano",
+      "data_type": "",
+      "description": "",
+      "domain": "",
+      "raw_variants": [
+        "AÑO"
+      ]
+    },
+    {
+      "raw_name": "SEMESTRE",
+      "canonical_name": "semestre",
+      "data_type": "",
+      "description": "",
+      "domain": "",
+      "raw_variants": [
+        "SEMESTRE"
+      ]
+    },
+    {
+      "raw_name": "DOCENTES",
+      "canonical_name": "docentes",
+      "data_type": "",
+      "description": "",
+      "domain": "",
+      "raw_variants": [
+        "DOCENTES"
+      ]
+    }
+  ]
+}

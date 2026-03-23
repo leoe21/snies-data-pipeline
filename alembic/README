@@ -1,0 +1,11 @@
+Alembic migrations for SNIES Data Pipeline.
+
+Run from project root:
+
+  alembic upgrade head   # apply all migrations
+  alembic current       # show current revision
+  alembic history       # list revisions
+
+Create a new migration:
+
+  alembic revision -m "add table xyz"

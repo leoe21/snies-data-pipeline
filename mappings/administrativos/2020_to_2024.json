@@ -1,0 +1,202 @@
+{
+  "dataset_sheet": "administrativos",
+  "old_year": 2020,
+  "new_year": 2024,
+  "min_score_auto": 0.88,
+  "min_score_keep": 0.7,
+  "mapping": {
+    "CÓDIGO DE LA INSTITUCIÓN": "CÓDIGO DE LA INSTITUCIÓN",
+    "IES_PADRE": "IES PADRE",
+    "INSTITUCIÓN DE EDUCACIÓN SUPERIOR (IES)": "INSTITUCIÓN DE EDUCACIÓN SUPERIOR (IES)",
+    "PRINCIPAL O SECCIONAL": "TIPO IES",
+    "ID SECTOR IES": "ID SECTOR IES",
+    "SECTOR IES": "SECTOR IES",
+    "ID CARACTER": "ID CARÁCTER IES",
+    "CARACTER IES": "CARÁCTER IES",
+    "CÓDIGO DEL DEPARTAMENTO (IES)": "CÓDIGO DEL DEPARTAMENTO (IES)",
+    "DEPARTAMENTO DE DOMICILIO DE LA IES": "DEPARTAMENTO DE DOMICILIO DE LA IES",
+    "CÓDIGO DEL MUNICIPIO IES": "CÓDIGO DEL MUNICIPIO (IES)",
+    "MUNICIPIO DE DOMICILIO DE LA IES": "MUNICIPIO DE DOMICILIO DE LA IES",
+    "Auxiliar": "AUXILIAR",
+    "Técnico": "TÉCNICO",
+    "Profesional": "PROFESIONAL",
+    "Directivo": "DIRECTIVO",
+    "Total": "TOTAL"
+  },
+  "candidates": [
+    {
+      "old_raw_name": "Total",
+      "new_raw_name": "TOTAL",
+      "score": 0.7655971479500892,
+      "score_description": 0.8556149732620321,
+      "score_domain": 0.1111111111111111,
+      "score_type": 1.0,
+      "score_name": 1.0,
+      "needs_review": true
+    },
+    {
+      "old_raw_name": "CÓDIGO DE LA INSTITUCIÓN",
+      "new_raw_name": "CÓDIGO DE LA INSTITUCIÓN",
+      "score": 0.7666666666666666,
+      "score_description": 0.6666666666666666,
+      "score_domain": 1.0,
+      "score_type": 1.0,
+      "score_name": 1.0,
+      "needs_review": true
+    },
+    {
+      "old_raw_name": "IES_PADRE",
+      "new_raw_name": "IES PADRE",
+      "score": 0.8388888888888889,
+      "score_description": 0.7857142857142857,
+      "score_domain": 1.0,
+      "score_type": 1.0,
+      "score_name": 0.8888888888888888,
+      "needs_review": true
+    },
+    {
+      "old_raw_name": "Auxiliar",
+      "new_raw_name": "AUXILIAR",
+      "score": 0.8634992458521871,
+      "score_description": 0.995475113122172,
+      "score_domain": 0.1111111111111111,
+      "score_type": 1.0,
+      "score_name": 1.0,
+      "needs_review": true
+    },
+    {
+      "old_raw_name": "Técnico",
+      "new_raw_name": "TÉCNICO",
+      "score": 0.8666666666666667,
+      "score_description": 1.0,
+      "score_domain": 0.1111111111111111,
+      "score_type": 1.0,
+      "score_name": 1.0,
+      "needs_review": true
+    },
+    {
+      "old_raw_name": "Profesional",
+      "new_raw_name": "PROFESIONAL",
+      "score": 0.8666666666666667,
+      "score_description": 1.0,
+      "score_domain": 0.1111111111111111,
+      "score_type": 1.0,
+      "score_name": 1.0,
+      "needs_review": true
+    },
+    {
+      "old_raw_name": "Directivo",
+      "new_raw_name": "DIRECTIVO",
+      "score": 0.8666666666666667,
+      "score_description": 1.0,
+      "score_domain": 0.1111111111111111,
+      "score_type": 1.0,
+      "score_name": 1.0,
+      "needs_review": true
+    },
+    {
+      "old_raw_name": "PRINCIPAL O SECCIONAL",
+      "new_raw_name": "TIPO IES",
+      "score": 0.9044827586206896,
+      "score_description": 1.0,
+      "score_domain": 1.0,
+      "score_type": 0.4,
+      "score_name": 0.3448275862068966,
+      "needs_review": false
+    },
+    {
+      "old_raw_name": "MUNICIPIO DE DOMICILIO DE LA IES",
+      "new_raw_name": "MUNICIPIO DE DOMICILIO DE LA IES",
+      "score": 0.9047826086956522,
+      "score_description": 0.906832298136646,
+      "score_domain": 1.0,
+      "score_type": 0.4,
+      "score_name": 1.0,
+      "needs_review": false
+    },
+    {
+      "old_raw_name": "DEPARTAMENTO DE DOMICILIO DE LA IES",
+      "new_raw_name": "DEPARTAMENTO DE DOMICILIO DE LA IES",
+      "score": 0.907125748502994,
+      "score_description": 0.9101796407185628,
+      "score_domain": 1.0,
+      "score_type": 0.4,
+      "score_name": 1.0,
+      "needs_review": false
+    },
+    {
+      "old_raw_name": "CÓDIGO DEL MUNICIPIO IES",
+      "new_raw_name": "CÓDIGO DEL MUNICIPIO (IES)",
+      "score": 0.9286229508196722,
+      "score_description": 0.9180327868852459,
+      "score_domain": 1.0,
+      "score_type": 0.8,
+      "score_name": 0.96,
+      "needs_review": false
+    },
+    {
+      "old_raw_name": "ID CARACTER",
+      "new_raw_name": "ID CARÁCTER IES",
+      "score": 0.9302464525765497,
+      "score_description": 0.9223300970873787,
+      "score_domain": 1.0,
+      "score_type": 1.0,
+      "score_name": 0.8461538461538461,
+      "needs_review": false
+    },
+    {
+      "old_raw_name": "CÓDIGO DEL DEPARTAMENTO (IES)",
+      "new_raw_name": "CÓDIGO DEL DEPARTAMENTO (IES)",
+      "score": 0.9344444444444444,
+      "score_description": 0.9206349206349206,
+      "score_domain": 1.0,
+      "score_type": 0.8,
+      "score_name": 1.0,
+      "needs_review": false
+    },
+    {
+      "old_raw_name": "CARACTER IES",
+      "new_raw_name": "CARÁCTER IES",
+      "score": 0.9623076923076922,
+      "score_description": 1.0,
+      "score_domain": 0.9487179487179487,
+      "score_type": 0.4,
+      "score_name": 1.0,
+      "needs_review": false
+    },
+    {
+      "old_raw_name": "ID SECTOR IES",
+      "new_raw_name": "ID SECTOR IES",
+      "score": 0.9654545454545455,
+      "score_description": 0.9506493506493506,
+      "score_domain": 1.0,
+      "score_type": 1.0,
+      "score_name": 1.0,
+      "needs_review": false
+    },
+    {
+      "old_raw_name": "SECTOR IES",
+      "new_raw_name": "SECTOR IES",
+      "score": 0.9791765032634356,
+      "score_description": 0.9815303430079155,
+      "score_domain": 0.9473684210526315,
+      "score_type": 1.0,
+      "score_name": 1.0,
+      "needs_review": false
+    },
+    {
+      "old_raw_name": "INSTITUCIÓN DE EDUCACIÓN SUPERIOR (IES)",
+      "new_raw_name": "INSTITUCIÓN DE EDUCACIÓN SUPERIOR (IES)",
+      "score": 1.0,
+      "score_description": 1.0,
+      "score_domain": 1.0,
+      "score_type": 1.0,
+      "score_name": 1.0,
+      "needs_review": false
+    }
+  ],
+  "unmatched_old": [
+    "AÑO",
+    "SEMESTRE"
+  ]
+}

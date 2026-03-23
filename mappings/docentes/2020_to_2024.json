@@ -1,0 +1,256 @@
+{
+  "dataset_sheet": "docentes",
+  "old_year": 2020,
+  "new_year": 2024,
+  "min_score_auto": 0.88,
+  "min_score_keep": 0.7,
+  "mapping": {
+    "CÓDIGO DE LA INSTITUCIÓN": "CÓDIGO DE LA INSTITUCIÓN",
+    "IES_PADRE": "IES PADRE",
+    "INSTITUCIÓN DE EDUCACIÓN SUPERIOR (IES)": "INSTITUCIÓN DE EDUCACIÓN SUPERIOR (IES)",
+    "PRINCIPAL O SECCIONAL": "TIPO IES",
+    "ID SECTOR IES": "ID SECTOR IES",
+    "SECTOR IES": "SECTOR IES",
+    "ID CARACTER": "ID CARÁCTER IES",
+    "CARACTER IES": "CARÁCTER IES",
+    "CÓDIGO DEL DEPARTAMENTO (IES)": "CÓDIGO DEL DEPARTAMENTO (IES)",
+    "DEPARTAMENTO DE DOMICILIO DE LA IES": "DEPARTAMENTO DE DOMICILIO DE LA IES",
+    "CÓDIGO DEL MUNICIPIO IES": "CÓDIGO DEL MUNICIPIO IES",
+    "MUNICIPIO DE DOMICILIO DE LA IES": "MUNICIPIO DE DOMICILIO DE LA IES",
+    "ID SEXO": "ID SEXO",
+    "SEXO DEL DOCENTE": "SEXO DEL DOCENTE",
+    "ID MÁXIMO NIVEL DE FORMACIÓN DEL DOCENTE": "ID MÁXIMO NIVEL DE FORMACIÓN DEL DOCENTE",
+    "MÁXIMO NIVEL \nDE FORMACIÓN\nDEL DOCENTE": "MÁXIMO NIVEL DE FORMACIÓN DEL DOCENTE",
+    "ID TIEMPO DE DEDICACIÓN": "ID TIEMPO DE DEDICACIÓN",
+    "TIEMPO DE DEDICACIÓN\nDEL DOCENTE": "TIEMPO DE DEDICACIÓN\nDEL DOCENTE",
+    "ID TIPO DE CONTRATO": "ID TIPO DE CONTRATO",
+    "TIPO DE CONTRATO\nDEL DOCENTE": "TIPO DE CONTRATO\nDEL DOCENTE",
+    "AÑO": "AÑO",
+    "No. DE DOCENTES": "DOCENTES"
+  },
+  "candidates": [
+    {
+      "old_raw_name": "CÓDIGO DE LA INSTITUCIÓN",
+      "new_raw_name": "CÓDIGO DE LA INSTITUCIÓN",
+      "score": 0.7566666666666666,
+      "score_description": 0.6666666666666666,
+      "score_domain": 1.0,
+      "score_type": 0.8,
+      "score_name": 1.0,
+      "needs_review": true
+    },
+    {
+      "old_raw_name": "AÑO",
+      "new_raw_name": "AÑO",
+      "score": 0.7740196078431373,
+      "score_description": 0.8676470588235294,
+      "score_domain": 0.1111111111111111,
+      "score_type": 1.0,
+      "score_name": 1.0,
+      "needs_review": true
+    },
+    {
+      "old_raw_name": "ID CARACTER",
+      "new_raw_name": "ID CARÁCTER IES",
+      "score": 0.7859180943675944,
+      "score_description": 0.9223300970873787,
+      "score_domain": 0.1044776119402985,
+      "score_type": 0.8,
+      "score_name": 0.8461538461538461,
+      "needs_review": true
+    },
+    {
+      "old_raw_name": "SEXO DEL DOCENTE",
+      "new_raw_name": "SEXO DEL DOCENTE",
+      "score": 0.8227963196824825,
+      "score_description": 0.9294605809128631,
+      "score_domain": 0.34782608695652173,
+      "score_type": 0.4,
+      "score_name": 1.0,
+      "needs_review": true
+    },
+    {
+      "old_raw_name": "IES_PADRE",
+      "new_raw_name": "IES PADRE",
+      "score": 0.8288888888888889,
+      "score_description": 0.7857142857142857,
+      "score_domain": 1.0,
+      "score_type": 0.8,
+      "score_name": 0.8888888888888888,
+      "needs_review": true
+    },
+    {
+      "old_raw_name": "No. DE DOCENTES",
+      "new_raw_name": "DOCENTES",
+      "score": 0.8362318840579711,
+      "score_description": 1.0,
+      "score_domain": 0.1111111111111111,
+      "score_type": 1.0,
+      "score_name": 0.6956521739130435,
+      "needs_review": true
+    },
+    {
+      "old_raw_name": "SECTOR IES",
+      "new_raw_name": "SECTOR IES",
+      "score": 0.8670712401055409,
+      "score_description": 0.9815303430079155,
+      "score_domain": 0.2,
+      "score_type": 1.0,
+      "score_name": 1.0,
+      "needs_review": true
+    },
+    {
+      "old_raw_name": "MÁXIMO NIVEL \nDE FORMACIÓN\nDEL DOCENTE",
+      "new_raw_name": "MÁXIMO NIVEL DE FORMACIÓN DEL DOCENTE",
+      "score": 0.8672483429076446,
+      "score_description": 0.9315068493150684,
+      "score_domain": 0.6612903225806451,
+      "score_type": 0.4,
+      "score_name": 0.96,
+      "needs_review": true
+    },
+    {
+      "old_raw_name": "ID MÁXIMO NIVEL DE FORMACIÓN DEL DOCENTE",
+      "new_raw_name": "ID MÁXIMO NIVEL DE FORMACIÓN DEL DOCENTE",
+      "score": 0.9024423727077144,
+      "score_description": 0.8898678414096917,
+      "score_domain": 0.9302325581395349,
+      "score_type": 0.8,
+      "score_name": 1.0,
+      "needs_review": false
+    },
+    {
+      "old_raw_name": "ID SEXO",
+      "new_raw_name": "ID SEXO",
+      "score": 0.9044083969465649,
+      "score_description": 0.9312977099236641,
+      "score_domain": 0.75,
+      "score_type": 0.8,
+      "score_name": 1.0,
+      "needs_review": false
+    },
+    {
+      "old_raw_name": "ID TIEMPO DE DEDICACIÓN",
+      "new_raw_name": "ID TIEMPO DE DEDICACIÓN",
+      "score": 0.9044444444444444,
+      "score_description": 0.9206349206349206,
+      "score_domain": 0.8,
+      "score_type": 0.8,
+      "score_name": 1.0,
+      "needs_review": false
+    },
+    {
+      "old_raw_name": "PRINCIPAL O SECCIONAL",
+      "new_raw_name": "TIPO IES",
+      "score": 0.9044827586206896,
+      "score_description": 1.0,
+      "score_domain": 1.0,
+      "score_type": 0.4,
+      "score_name": 0.3448275862068966,
+      "needs_review": false
+    },
+    {
+      "old_raw_name": "MUNICIPIO DE DOMICILIO DE LA IES",
+      "new_raw_name": "MUNICIPIO DE DOMICILIO DE LA IES",
+      "score": 0.9047826086956522,
+      "score_description": 0.906832298136646,
+      "score_domain": 1.0,
+      "score_type": 0.4,
+      "score_name": 1.0,
+      "needs_review": false
+    },
+    {
+      "old_raw_name": "TIEMPO DE DEDICACIÓN\nDEL DOCENTE",
+      "new_raw_name": "TIEMPO DE DEDICACIÓN\nDEL DOCENTE",
+      "score": 0.9057905982905982,
+      "score_description": 0.9206349206349206,
+      "score_domain": 0.9423076923076923,
+      "score_type": 0.4,
+      "score_name": 1.0,
+      "needs_review": false
+    },
+    {
+      "old_raw_name": "DEPARTAMENTO DE DOMICILIO DE LA IES",
+      "new_raw_name": "DEPARTAMENTO DE DOMICILIO DE LA IES",
+      "score": 0.907125748502994,
+      "score_description": 0.9101796407185628,
+      "score_domain": 1.0,
+      "score_type": 0.4,
+      "score_name": 1.0,
+      "needs_review": false
+    },
+    {
+      "old_raw_name": "ID SECTOR IES",
+      "new_raw_name": "ID SECTOR IES",
+      "score": 0.9179545454545454,
+      "score_description": 0.9506493506493506,
+      "score_domain": 0.75,
+      "score_type": 0.8,
+      "score_name": 1.0,
+      "needs_review": false
+    },
+    {
+      "old_raw_name": "CÓDIGO DEL MUNICIPIO IES",
+      "new_raw_name": "CÓDIGO DEL MUNICIPIO IES",
+      "score": 0.9326229508196722,
+      "score_description": 0.9180327868852459,
+      "score_domain": 1.0,
+      "score_type": 0.8,
+      "score_name": 1.0,
+      "needs_review": false
+    },
+    {
+      "old_raw_name": "CÓDIGO DEL DEPARTAMENTO (IES)",
+      "new_raw_name": "CÓDIGO DEL DEPARTAMENTO (IES)",
+      "score": 0.9344444444444444,
+      "score_description": 0.9206349206349206,
+      "score_domain": 1.0,
+      "score_type": 0.8,
+      "score_name": 1.0,
+      "needs_review": false
+    },
+    {
+      "old_raw_name": "TIPO DE CONTRATO\nDEL DOCENTE",
+      "new_raw_name": "TIPO DE CONTRATO\nDEL DOCENTE",
+      "score": 0.9494736842105262,
+      "score_description": 1.0,
+      "score_domain": 0.8631578947368421,
+      "score_type": 0.4,
+      "score_name": 1.0,
+      "needs_review": false
+    },
+    {
+      "old_raw_name": "CARACTER IES",
+      "new_raw_name": "CARÁCTER IES",
+      "score": 0.9623076923076922,
+      "score_description": 1.0,
+      "score_domain": 0.9487179487179487,
+      "score_type": 0.4,
+      "score_name": 1.0,
+      "needs_review": false
+    },
+    {
+      "old_raw_name": "INSTITUCIÓN DE EDUCACIÓN SUPERIOR (IES)",
+      "new_raw_name": "INSTITUCIÓN DE EDUCACIÓN SUPERIOR (IES)",
+      "score": 0.97,
+      "score_description": 1.0,
+      "score_domain": 1.0,
+      "score_type": 0.4,
+      "score_name": 1.0,
+      "needs_review": false
+    },
+    {
+      "old_raw_name": "ID TIPO DE CONTRATO",
+      "new_raw_name": "ID TIPO DE CONTRATO",
+      "score": 0.975,
+      "score_description": 1.0,
+      "score_domain": 0.9,
+      "score_type": 0.8,
+      "score_name": 1.0,
+      "needs_review": false
+    }
+  ],
+  "unmatched_old": [
+    "SEMESTRE"
+  ]
+}

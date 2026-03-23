@@ -1,0 +1,422 @@
+{
+  "dataset_sheet": "primer_curso",
+  "old_year": 2020,
+  "new_year": 2024,
+  "min_score_auto": 0.88,
+  "min_score_keep": 0.7,
+  "mapping": {
+    "CÓDIGO DE LA INSTITUCIÓN": "CÓDIGO DE LA INSTITUCIÓN",
+    "IES_PADRE": "IES PADRE",
+    "INSTITUCIÓN DE EDUCACIÓN SUPERIOR (IES)": "INSTITUCIÓN DE EDUCACIÓN SUPERIOR (IES)",
+    "PRINCIPAL O SECCIONAL": "TIPO IES",
+    "ID SECTOR IES": "ID SECTOR IES",
+    "SECTOR IES": "SECTOR IES",
+    "ID CARACTER": "ID CARÁCTER IES",
+    "CARACTER IES": "CARÁCTER IES",
+    "CÓDIGO DEL DEPARTAMENTO (IES)": "CÓDIGO DEL DEPARTAMENTO (IES)",
+    "DEPARTAMENTO DE DOMICILIO DE LA IES": "DEPARTAMENTO DE DOMICILIO DE LA IES",
+    "CÓDIGO DEL MUNICIPIO IES": "CÓDIGO DEL MUNICIPIO IES",
+    "MUNICIPIO DE DOMICILIO DE LA IES": "MUNICIPIO DE DOMICILIO DE LA IES",
+    "CÓDIGO SNIES DEL PROGRAMA": "CÓDIGO SNIES DEL PROGRAMA",
+    "PROGRAMA ACADÉMICO": "PROGRAMA ACADÉMICO",
+    "ID NIVEL ACADÉMICO": "ID NIVEL ACADÉMICO",
+    "NIVEL ACADÉMICO": "NIVEL ACADÉMICO",
+    "ID NIVEL DE FORMACIÓN": "ID NIVEL DE FORMACIÓN",
+    "NIVEL DE FORMACIÓN": "NIVEL DE FORMACIÓN",
+    "METODOLOGÍA": "MODALIDAD",
+    "ID ÁREA": "ID ÁREA",
+    "ÁREA DE CONOCIMIENTO": "ÁREA DE CONOCIMIENTO",
+    "ID NÚCLEO": "ID NÚCLEO",
+    "ID CINE CAMPO AMPLIO": "ID CINE CAMPO AMPLIO",
+    "DESC CINE CAMPO AMPLIO": "DESC CINE CAMPO AMPLIO",
+    "ID CINE CAMPO ESPECIFICO": "ID CINE CAMPO ESPECIFICO",
+    "DESC CINE CAMPO ESPECIFICO": "DESC CINE CAMPO ESPECIFICO",
+    "ID CINE CODIGO DETALLADO": "ID CINE CAMPO DETALLADO",
+    "DESC CINE CODIGO DETALLADO": "DESC CINE CAMPO DETALLADO",
+    "CÓDIGO DEL DEPARTAMENTO (PROGRAMA)": "CÓDIGO DEL DEPARTAMENTO (PROGRAMA)",
+    "DEPARTAMENTO DE OFERTA DEL PROGRAMA": "DEPARTAMENTO DE OFERTA DEL PROGRAMA",
+    "CÓDIGO DEL MUNICIPIO (PROGRAMA)": "CÓDIGO DEL MUNICIPIO (PROGRAMA)",
+    "MUNICIPIO DE OFERTA DEL PROGRAMA": "MUNICIPIO DE OFERTA DEL PROGRAMA",
+    "ID SEXO": "ID SEXO",
+    "SEXO": "SEXO",
+    "AÑO": "AÑO",
+    "SEMESTRE": "SEMESTRE",
+    "PRIMER CURSO": "MATRICULADOS PRIMER CURSO"
+  },
+  "candidates": [
+    {
+      "old_raw_name": "SEXO",
+      "new_raw_name": "SEXO",
+      "score": 0.7311075059485181,
+      "score_description": 0.7898550724637681,
+      "score_domain": 0.3880597014925373,
+      "score_type": 0.4,
+      "score_name": 1.0,
+      "needs_review": true
+    },
+    {
+      "old_raw_name": "METODOLOGÍA",
+      "new_raw_name": "MODALIDAD",
+      "score": 0.73363896448259,
+      "score_description": 0.9215686274509803,
+      "score_domain": 0.05693950177935943,
+      "score_type": 0.4,
+      "score_name": 0.6,
+      "needs_review": true
+    },
+    {
+      "old_raw_name": "CÓDIGO DE LA INSTITUCIÓN",
+      "new_raw_name": "CÓDIGO DE LA INSTITUCIÓN",
+      "score": 0.7566666666666666,
+      "score_description": 0.6666666666666666,
+      "score_domain": 1.0,
+      "score_type": 0.8,
+      "score_name": 1.0,
+      "needs_review": true
+    },
+    {
+      "old_raw_name": "ID SEXO",
+      "new_raw_name": "ID SEXO",
+      "score": 0.790735294117647,
+      "score_description": 0.7867647058823529,
+      "score_domain": 0.6666666666666666,
+      "score_type": 0.8,
+      "score_name": 1.0,
+      "needs_review": true
+    },
+    {
+      "old_raw_name": "IES_PADRE",
+      "new_raw_name": "IES PADRE",
+      "score": 0.8288888888888889,
+      "score_description": 0.7857142857142857,
+      "score_domain": 1.0,
+      "score_type": 0.8,
+      "score_name": 0.8888888888888888,
+      "needs_review": true
+    },
+    {
+      "old_raw_name": "PRIMER CURSO",
+      "new_raw_name": "MATRICULADOS PRIMER CURSO",
+      "score": 0.8315315315315316,
+      "score_description": 1.0,
+      "score_domain": 0.1111111111111111,
+      "score_type": 1.0,
+      "score_name": 0.6486486486486487,
+      "needs_review": true
+    },
+    {
+      "old_raw_name": "CÓDIGO SNIES DEL PROGRAMA",
+      "new_raw_name": "CÓDIGO SNIES DEL PROGRAMA",
+      "score": 0.85,
+      "score_description": 0.8,
+      "score_domain": 1.0,
+      "score_type": 0.8,
+      "score_name": 1.0,
+      "needs_review": true
+    },
+    {
+      "old_raw_name": "NIVEL DE FORMACIÓN",
+      "new_raw_name": "NIVEL DE FORMACIÓN",
+      "score": 0.8556119182467372,
+      "score_description": 0.8702290076335878,
+      "score_domain": 0.843010752688172,
+      "score_type": 0.4,
+      "score_name": 1.0,
+      "needs_review": true
+    },
+    {
+      "old_raw_name": "SEMESTRE",
+      "new_raw_name": "SEMESTRE",
+      "score": 0.8630769230769231,
+      "score_description": 1.0,
+      "score_domain": 0.15384615384615385,
+      "score_type": 0.8,
+      "score_name": 1.0,
+      "needs_review": true
+    },
+    {
+      "old_raw_name": "AÑO",
+      "new_raw_name": "AÑO",
+      "score": 0.8666666666666667,
+      "score_description": 1.0,
+      "score_domain": 0.1111111111111111,
+      "score_type": 1.0,
+      "score_name": 1.0,
+      "needs_review": true
+    },
+    {
+      "old_raw_name": "ID NIVEL DE FORMACIÓN",
+      "new_raw_name": "ID NIVEL DE FORMACIÓN",
+      "score": 0.869156010230179,
+      "score_description": 0.8739495798319328,
+      "score_domain": 0.782608695652174,
+      "score_type": 0.8,
+      "score_name": 1.0,
+      "needs_review": true
+    },
+    {
+      "old_raw_name": "MUNICIPIO DE OFERTA DEL PROGRAMA",
+      "new_raw_name": "MUNICIPIO DE OFERTA DEL PROGRAMA",
+      "score": 0.8798228346456692,
+      "score_description": 0.8818897637795275,
+      "score_domain": 1.0,
+      "score_type": 0.25,
+      "score_name": 1.0,
+      "needs_review": true
+    },
+    {
+      "old_raw_name": "ID CARACTER",
+      "new_raw_name": "ID CARÁCTER IES",
+      "score": 0.8869131192432164,
+      "score_description": 0.9223300970873787,
+      "score_domain": 0.7777777777777778,
+      "score_type": 0.8,
+      "score_name": 0.8461538461538461,
+      "needs_review": false
+    },
+    {
+      "old_raw_name": "DEPARTAMENTO DE OFERTA DEL PROGRAMA",
+      "new_raw_name": "DEPARTAMENTO DE OFERTA DEL PROGRAMA",
+      "score": 0.8910526315789473,
+      "score_description": 0.8872180451127819,
+      "score_domain": 1.0,
+      "score_type": 0.4,
+      "score_name": 1.0,
+      "needs_review": false
+    },
+    {
+      "old_raw_name": "PRINCIPAL O SECCIONAL",
+      "new_raw_name": "TIPO IES",
+      "score": 0.9044827586206896,
+      "score_description": 1.0,
+      "score_domain": 1.0,
+      "score_type": 0.4,
+      "score_name": 0.3448275862068966,
+      "needs_review": false
+    },
+    {
+      "old_raw_name": "MUNICIPIO DE DOMICILIO DE LA IES",
+      "new_raw_name": "MUNICIPIO DE DOMICILIO DE LA IES",
+      "score": 0.9047826086956522,
+      "score_description": 0.906832298136646,
+      "score_domain": 1.0,
+      "score_type": 0.4,
+      "score_name": 1.0,
+      "needs_review": false
+    },
+    {
+      "old_raw_name": "DEPARTAMENTO DE DOMICILIO DE LA IES",
+      "new_raw_name": "DEPARTAMENTO DE DOMICILIO DE LA IES",
+      "score": 0.907125748502994,
+      "score_description": 0.9101796407185628,
+      "score_domain": 1.0,
+      "score_type": 0.4,
+      "score_name": 1.0,
+      "needs_review": false
+    },
+    {
+      "old_raw_name": "ID ÁREA",
+      "new_raw_name": "ID ÁREA",
+      "score": 0.9133576642335767,
+      "score_description": 0.8905109489051095,
+      "score_domain": 1.0,
+      "score_type": 0.8,
+      "score_name": 1.0,
+      "needs_review": false
+    },
+    {
+      "old_raw_name": "ID SECTOR IES",
+      "new_raw_name": "ID SECTOR IES",
+      "score": 0.9179545454545454,
+      "score_description": 0.9506493506493506,
+      "score_domain": 0.75,
+      "score_type": 0.8,
+      "score_name": 1.0,
+      "needs_review": false
+    },
+    {
+      "old_raw_name": "CÓDIGO DEL DEPARTAMENTO (PROGRAMA)",
+      "new_raw_name": "CÓDIGO DEL DEPARTAMENTO (PROGRAMA)",
+      "score": 0.9204635761589405,
+      "score_description": 0.9006622516556292,
+      "score_domain": 1.0,
+      "score_type": 0.8,
+      "score_name": 1.0,
+      "needs_review": false
+    },
+    {
+      "old_raw_name": "ID NÚCLEO",
+      "new_raw_name": "ID NÚCLEO",
+      "score": 0.922258064516129,
+      "score_description": 0.9032258064516129,
+      "score_domain": 1.0,
+      "score_type": 0.8,
+      "score_name": 1.0,
+      "needs_review": false
+    },
+    {
+      "old_raw_name": "CÓDIGO DEL MUNICIPIO (PROGRAMA)",
+      "new_raw_name": "CÓDIGO DEL MUNICIPIO (PROGRAMA)",
+      "score": 0.9275862068965517,
+      "score_description": 0.896551724137931,
+      "score_domain": 1.0,
+      "score_type": 1.0,
+      "score_name": 1.0,
+      "needs_review": false
+    },
+    {
+      "old_raw_name": "CÓDIGO DEL MUNICIPIO IES",
+      "new_raw_name": "CÓDIGO DEL MUNICIPIO IES",
+      "score": 0.9326229508196722,
+      "score_description": 0.9180327868852459,
+      "score_domain": 1.0,
+      "score_type": 0.8,
+      "score_name": 1.0,
+      "needs_review": false
+    },
+    {
+      "old_raw_name": "ID CINE CAMPO AMPLIO",
+      "new_raw_name": "ID CINE CAMPO AMPLIO",
+      "score": 0.9338502673796791,
+      "score_description": 0.9197860962566845,
+      "score_domain": 1.0,
+      "score_type": 0.8,
+      "score_name": 1.0,
+      "needs_review": false
+    },
+    {
+      "old_raw_name": "CÓDIGO DEL DEPARTAMENTO (IES)",
+      "new_raw_name": "CÓDIGO DEL DEPARTAMENTO (IES)",
+      "score": 0.9344444444444444,
+      "score_description": 0.9206349206349206,
+      "score_domain": 1.0,
+      "score_type": 0.8,
+      "score_name": 1.0,
+      "needs_review": false
+    },
+    {
+      "old_raw_name": "ID CINE CAMPO ESPECIFICO",
+      "new_raw_name": "ID CINE CAMPO ESPECIFICO",
+      "score": 0.9361538461538462,
+      "score_description": 0.9230769230769231,
+      "score_domain": 1.0,
+      "score_type": 0.8,
+      "score_name": 1.0,
+      "needs_review": false
+    },
+    {
+      "old_raw_name": "ID NIVEL ACADÉMICO",
+      "new_raw_name": "ID NIVEL ACADÉMICO",
+      "score": 0.9525,
+      "score_description": 1.0,
+      "score_domain": 0.75,
+      "score_type": 0.8,
+      "score_name": 1.0,
+      "needs_review": false
+    },
+    {
+      "old_raw_name": "DESC CINE CODIGO DETALLADO",
+      "new_raw_name": "DESC CINE CAMPO DETALLADO",
+      "score": 0.9562745098039216,
+      "score_description": 1.0,
+      "score_domain": 1.0,
+      "score_type": 0.4,
+      "score_name": 0.8627450980392157,
+      "needs_review": false
+    },
+    {
+      "old_raw_name": "CARACTER IES",
+      "new_raw_name": "CARÁCTER IES",
+      "score": 0.9599159663865545,
+      "score_description": 1.0,
+      "score_domain": 0.9327731092436975,
+      "score_type": 0.4,
+      "score_name": 1.0,
+      "needs_review": false
+    },
+    {
+      "old_raw_name": "NIVEL ACADÉMICO",
+      "new_raw_name": "NIVEL ACADÉMICO",
+      "score": 0.96,
+      "score_description": 1.0,
+      "score_domain": 0.9333333333333333,
+      "score_type": 0.4,
+      "score_name": 1.0,
+      "needs_review": false
+    },
+    {
+      "old_raw_name": "INSTITUCIÓN DE EDUCACIÓN SUPERIOR (IES)",
+      "new_raw_name": "INSTITUCIÓN DE EDUCACIÓN SUPERIOR (IES)",
+      "score": 0.97,
+      "score_description": 1.0,
+      "score_domain": 1.0,
+      "score_type": 0.4,
+      "score_name": 1.0,
+      "needs_review": false
+    },
+    {
+      "old_raw_name": "PROGRAMA ACADÉMICO",
+      "new_raw_name": "PROGRAMA ACADÉMICO",
+      "score": 0.97,
+      "score_description": 1.0,
+      "score_domain": 1.0,
+      "score_type": 0.4,
+      "score_name": 1.0,
+      "needs_review": false
+    },
+    {
+      "old_raw_name": "ÁREA DE CONOCIMIENTO",
+      "new_raw_name": "ÁREA DE CONOCIMIENTO",
+      "score": 0.97,
+      "score_description": 1.0,
+      "score_domain": 1.0,
+      "score_type": 0.4,
+      "score_name": 1.0,
+      "needs_review": false
+    },
+    {
+      "old_raw_name": "DESC CINE CAMPO AMPLIO",
+      "new_raw_name": "DESC CINE CAMPO AMPLIO",
+      "score": 0.97,
+      "score_description": 1.0,
+      "score_domain": 1.0,
+      "score_type": 0.4,
+      "score_name": 1.0,
+      "needs_review": false
+    },
+    {
+      "old_raw_name": "DESC CINE CAMPO ESPECIFICO",
+      "new_raw_name": "DESC CINE CAMPO ESPECIFICO",
+      "score": 0.97,
+      "score_description": 1.0,
+      "score_domain": 1.0,
+      "score_type": 0.4,
+      "score_name": 1.0,
+      "needs_review": false
+    },
+    {
+      "old_raw_name": "SECTOR IES",
+      "new_raw_name": "SECTOR IES",
+      "score": 0.9720712401055409,
+      "score_description": 0.9815303430079155,
+      "score_domain": 0.9,
+      "score_type": 1.0,
+      "score_name": 1.0,
+      "needs_review": false
+    },
+    {
+      "old_raw_name": "ID CINE CODIGO DETALLADO",
+      "new_raw_name": "ID CINE CAMPO DETALLADO",
+      "score": 0.9751063829787234,
+      "score_description": 1.0,
+      "score_domain": 1.0,
+      "score_type": 0.8,
+      "score_name": 0.851063829787234,
+      "needs_review": false
+    }
+  ],
+  "unmatched_old": [
+    "ID METODOLOGÍA",
+    "NÚCLEO BÁSICO DEL CONOCIMIENTO (NBC)"
+  ]
+}
