@@ -22,7 +22,7 @@ from src.utils.logger import get_logger
 logger = get_logger(__name__)
 
 
-CONTRACTS_2024_DIR = PROJECT_ROOT / "contracts" / "2024"
+CONTRACTS_ROOT = PROJECT_ROOT / "contracts"
 STAGING_ROOT = PROJECT_ROOT / "staging_csv"
 
 # folder -> contract sheet
@@ -46,14 +46,14 @@ class ValidationResult:
     extra_columns: list[str]
 
 
-def _load_contract_fields(contract_sheet: str) -> set[str]:
-    p = CONTRACTS_2024_DIR / f"{contract_sheet}.json"
+def _load_contract_fields(contract_sheet: str, contract_year: int) -> set[str]:
+    p = CONTRACTS_ROOT / str(contract_year) / f"{contract_sheet}.json"
     data = json.loads(p.read_text(encoding="utf-8"))
     # expected raw variants for header matching; for validation use canonical_name set
     return {f["canonical_name"] for f in data.get("fields", []) if f.get("canonical_name")}
 
 
-def validate_one_csv(path: Path) -> Optional[ValidationResult]:
+def validate_one_csv(path: Path, *, contract_year: int = 2024) -> Optional[ValidationResult]:
     dataset = path.parent.name
     if dataset == "metadatos_bases_consolidadas":
         return None
@@ -65,7 +65,7 @@ def validate_one_csv(path: Path) -> Optional[ValidationResult]:
         logger.warning("Sin contrato asociado para dataset '%s' (%s)", dataset, path.name)
         return None
 
-    expected = _load_contract_fields(contract_sheet)
+    expected = _load_contract_fields(contract_sheet, contract_year=contract_year)
     # leer como string para evitar warnings de mixed types
     df = read_staging_csv(path, dtype=str)
     actual = {str(c).strip() for c in df.columns if str(c).strip()}
@@ -79,13 +79,13 @@ def validate_one_csv(path: Path) -> Optional[ValidationResult]:
     return ValidationResult(
         dataset=dataset,
         file=str(path),
-        contract=str(CONTRACTS_2024_DIR / f"{contract_sheet}.json"),
+        contract=str(CONTRACTS_ROOT / str(contract_year) / f"{contract_sheet}.json"),
         missing_columns=missing,
         extra_columns=extra,
     )
 
 
-def validate_all_staging() -> list[ValidationResult]:
+def validate_all_staging(*, contract_year: int = 2024) -> list[ValidationResult]:
     results: list[ValidationResult] = []
     for dataset_dir in STAGING_ROOT.iterdir():
         if not dataset_dir.is_dir():
@@ -93,7 +93,7 @@ def validate_all_staging() -> list[ValidationResult]:
         if dataset_dir.name == "metadatos_bases_consolidadas":
             continue
         for csv in dataset_dir.glob("*.csv"):
-            r = validate_one_csv(csv)
+            r = validate_one_csv(csv, contract_year=contract_year)
             if r:
                 results.append(r)
     return results

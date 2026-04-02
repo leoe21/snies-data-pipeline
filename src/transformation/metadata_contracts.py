@@ -62,14 +62,21 @@ def canonicalize_field_name(raw: str) -> str:
     return s
 
 
-def _read_csv_flexible(path: Path) -> pd.DataFrame:
+def _read_csv_flexible(path: Path) -> tuple[pd.DataFrame, str]:
     """
     Lee CSV de metadatos. Intenta UTF-8 y hace fallback a latin-1 (Excel/Windows).
     """
-    try:
-        return pd.read_csv(path, dtype=str, encoding="utf-8")
-    except UnicodeDecodeError:
-        return pd.read_csv(path, dtype=str, encoding="latin-1")
+    encodings = ("utf-8-sig", "utf-8", "latin-1", "cp1252")
+    last_error: Optional[Exception] = None
+    for enc in encodings:
+        try:
+            return pd.read_csv(path, dtype=str, encoding=enc), enc
+        except UnicodeDecodeError as exc:
+            last_error = exc
+
+    if last_error is not None:
+        raise ValueError(f"No se pudo leer CSV con encodings conocidos: {path}") from last_error
+    raise ValueError(f"No se pudo leer CSV: {path}")
 
 
 def parse_metadata_dictionary(path: Path) -> tuple[dict, list[FieldSpec]]:
@@ -78,7 +85,7 @@ def parse_metadata_dictionary(path: Path) -> tuple[dict, list[FieldSpec]]:
     - header_info: {nombre_base, definicion, elaborado_por, fecha}
     - fields: lista de FieldSpec
     """
-    df = _read_csv_flexible(path)
+    df, encoding_used = _read_csv_flexible(path)
 
     # Encuentra la fila donde empieza la tabla (primera col == 'Nombre del Campo')
     col0 = df.columns[0]
@@ -91,10 +98,10 @@ def parse_metadata_dictionary(path: Path) -> tuple[dict, list[FieldSpec]]:
         raise ValueError(f"No se encontró cabecera 'Nombre del Campo' en {path}")
 
     header_rows = df.iloc[:start_idx].copy()
-    table = _read_csv_flexible(path)
+    table, _ = _read_csv_flexible(path)
     table = table.iloc[start_idx:].copy()
     # re-leer con skiprows usando pandas para fijar headers reales
-    table = pd.read_csv(path, skiprows=start_idx, dtype=str, encoding="latin-1" if "latin-1" in str(table.dtypes) else None)  # type: ignore
+    table = pd.read_csv(path, skiprows=start_idx, dtype=str, encoding=encoding_used)
 
     # Si la primera fila es template (campo vacío), removerla
     if len(table) and (pd.isna(table.iloc[0, 0]) or str(table.iloc[0, 0]).strip() == ""):

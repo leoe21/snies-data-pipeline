@@ -33,7 +33,7 @@ def process_one_excel(file_path: Path) -> bool:
         df = standardize_dataframe(df)
         dataset_type = dataset_type_from_path(file_path)
         table_name = table_name_from_dataset_type(dataset_type)
-        load_dataframe_to_postgres(df, table_name, if_exists="replace")
+        load_dataframe_to_postgres(df, table_name, if_exists="append")
         return True
     except Exception as e:
         logger.exception("Error procesando %s: %s", file_path, e)
@@ -55,7 +55,7 @@ def process_one_csv(file_path: Path) -> bool:
         df = standardize_dataframe(df)
         dataset_type = file_path.parent.name
         table_name = table_name_from_dataset_type(dataset_type)
-        load_dataframe_to_postgres(df, table_name, if_exists="replace")
+        load_dataframe_to_postgres(df, table_name, if_exists="append")
         return True
     except Exception as e:
         logger.exception("Error procesando %s: %s", file_path, e)

@@ -17,8 +17,13 @@ def main() -> None:
     setup_logger("snies_validation", log_to_file=True)
     logger = get_logger("snies_validation")
 
-    results = validate_all_staging()
+    contract_year = 2024
+    if len(sys.argv) > 1 and sys.argv[1].isdigit():
+        contract_year = int(sys.argv[1])
+
+    results = validate_all_staging(contract_year=contract_year)
     logger.info("Validaciones ejecutadas: %d", len(results))
+    logger.info("Año de contrato usado: %d", contract_year)
 
     # resumen por archivo con problemas
     problems = [r for r in results if r.missing_columns or r.extra_columns]

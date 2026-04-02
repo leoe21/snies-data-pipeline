@@ -20,6 +20,7 @@ from src.ingestion import run_ingestion
 from src.transformation.excel_to_csv import run_csv_staging
 from src.transformation.metadata_contracts import generate_all_contracts
 from src.transformation.field_mapping import build_mapping, write_mapping_file
+from src.transformation.validate_staging import validate_all_staging
 from src.transformation.load_matriculados_db import load_matriculados_unified_to_db
 from src.transformation.load_primer_curso_db import load_primer_curso_unified_to_db
 from src.transformation.load_inscritos_db import load_inscritos_unified_to_db
@@ -28,7 +29,20 @@ from src.transformation.load_docentes_db import load_docentes_unified_to_db
 from src.transformation.load_administrativos_db import load_administrativos_unified_to_db
 from src.transformation.load_graduados_db import load_graduados_unified_to_db
 from src.utils.logger import setup_logger, get_logger
-from src.config import PROJECT_ROOT
+from src.config import PROJECT_ROOT, SNIES_STAGING_VALIDATION_STRICT
+
+
+DATASET_SHEETS = (
+    "matriculados",
+    "primer_curso",
+    "inscritos",
+    "admitidos",
+    "docentes",
+    "administrativos",
+    "graduados",
+)
+
+REQUIRED_OLD_YEARS = (2020, 2023)
 
 
 def _infer_latest_metadata_year() -> int:
@@ -50,6 +64,54 @@ def _infer_latest_metadata_year() -> int:
     return max(years)
 
 
+def _validate_required_metadata(canonical_year: int) -> None:
+    """
+    Falla temprano si faltan metadatos requeridos para construir mapeos
+    usados por los loaders unificados.
+    """
+    base = PROJECT_ROOT / "staging_csv" / "metadatos_bases_consolidadas"
+    missing: list[str] = []
+    for dataset_sheet in DATASET_SHEETS:
+        canonical_path = base / f"{canonical_year}_metadatos_bases_consolidadas__{dataset_sheet}.csv"
+        if not canonical_path.exists():
+            missing.append(str(canonical_path))
+        for old_year in REQUIRED_OLD_YEARS:
+            old_path = base / f"{old_year}_metadatos_bases_consolidadas__{dataset_sheet}.csv"
+            if not old_path.exists():
+                missing.append(str(old_path))
+
+    if missing:
+        missing_list = "\n - " + "\n - ".join(sorted(missing))
+        raise FileNotFoundError(
+            "Faltan metadatos requeridos para generar mapeos obligatorios. "
+            f"Revise staging_csv/metadatos_bases_consolidadas:{missing_list}"
+        )
+
+
+def _validate_required_mappings(canonical_year: int) -> None:
+    """
+    Falla temprano si después de generar mapeos falta alguno obligatorio.
+    """
+    missing: list[str] = []
+    for dataset_sheet in DATASET_SHEETS:
+        for old_year in REQUIRED_OLD_YEARS:
+            mapping_path = (
+                PROJECT_ROOT
+                / "mappings"
+                / dataset_sheet
+                / f"{old_year}_to_{canonical_year}.json"
+            )
+            if not mapping_path.exists():
+                missing.append(str(mapping_path))
+
+    if missing:
+        missing_list = "\n - " + "\n - ".join(sorted(missing))
+        raise FileNotFoundError(
+            "Faltan mapeos obligatorios para la carga unificada. "
+            f"Revise generación de mappings:{missing_list}"
+        )
+
+
 def main() -> None:
     setup_logger("snies_pipeline", log_to_file=True)
     logger = get_logger("snies_pipeline")
@@ -63,28 +125,15 @@ def main() -> None:
 
         canonical_year = _infer_latest_metadata_year()
         logger.info("Contratos: metadato canónico (latest) = %d", canonical_year)
+        _validate_required_metadata(canonical_year=canonical_year)
 
         logger.info("Inicio pipeline: contratos (metadatos -> contracts/).")
         out = generate_all_contracts(year=canonical_year, include_variants_from_year=2020)
         logger.info("Contratos generados: %d", len(out))
 
         # Mapeos para datasets unificados (renombres desde años históricos).
-        for dataset_sheet in ("matriculados", "primer_curso", "inscritos", "admitidos", "docentes", "administrativos", "graduados"):
-            for old_year in (2020, 2023):
-                old_path = (
-                    PROJECT_ROOT
-                    / "staging_csv"
-                    / "metadatos_bases_consolidadas"
-                    / f"{old_year}_metadatos_bases_consolidadas__{dataset_sheet}.csv"
-                )
-                if not old_path.exists():
-                    logger.warning(
-                        "No existe metadata %d para %s, se omite mapping",
-                        old_year,
-                        dataset_sheet,
-                    )
-                    continue
-
+        for dataset_sheet in DATASET_SHEETS:
+            for old_year in REQUIRED_OLD_YEARS:
                 payload = build_mapping(
                     dataset_sheet=dataset_sheet,
                     old_year=old_year,
@@ -97,6 +146,32 @@ def main() -> None:
                     / f"{old_year}_to_{canonical_year}.json"
                 )
                 write_mapping_file(payload, out_path)
+        _validate_required_mappings(canonical_year=canonical_year)
+
+        logger.info("Inicio pipeline: validación de staging contra contratos.")
+        validation_results = validate_all_staging(contract_year=canonical_year)
+        missing_problems = [r for r in validation_results if r.missing_columns]
+        extra_problems = [r for r in validation_results if r.extra_columns]
+        logger.info(
+            "Validación staging: archivos=%d con_missing=%d con_extra=%d",
+            len(validation_results),
+            len(missing_problems),
+            len(extra_problems),
+        )
+        if extra_problems:
+            logger.warning(
+                "Se detectaron columnas extra en %d archivos (se registran para seguimiento).",
+                len(extra_problems),
+            )
+        if missing_problems and SNIES_STAGING_VALIDATION_STRICT:
+            sample = "\n - " + "\n - ".join(
+                f"{Path(r.file).name}: {len(r.missing_columns)} faltantes"
+                for r in missing_problems[:10]
+            )
+            raise ValueError(
+                "Validación staging falló: hay columnas faltantes respecto al contrato. "
+                f"Archivos afectados (muestra):{sample}"
+            )
 
         logger.info("Inicio pipeline: load analítico (staging -> snies_matriculados).")
         load_matriculados_unified_to_db()

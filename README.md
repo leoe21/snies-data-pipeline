@@ -89,6 +89,35 @@ Si quieres correr **todo el proceso actual** (descargar Excels y convertir a CSV
 python src/pipeline/run_pipeline.py
 ```
 
+### Ejecución programada (Scheduler semestral)
+
+Para operación en servidor, el proyecto incluye un scheduler portable con APScheduler:
+
+```bash
+python src/pipeline/run_scheduler.py
+```
+
+Modo ejecución única (útil para pruebas operativas o triggers manuales):
+
+```bash
+python src/pipeline/run_scheduler.py --run-once
+```
+
+Variables de entorno de scheduler (ver `.env.example`):
+
+- `SNIES_SCHEDULER_ENABLED` (default: true)
+- `SNIES_SCHEDULER_TIMEZONE` (default: UTC)
+- `SNIES_SCHEDULER_MONTHS` (default: `1,7`)
+- `SNIES_SCHEDULER_DAY` (default: 1)
+- `SNIES_SCHEDULER_HOUR` (default: 2)
+- `SNIES_SCHEDULER_MINUTE` (default: 0)
+- `SNIES_SCHEDULER_MISFIRE_GRACE_SECONDS` (default: 86400)
+- `SNIES_SCHEDULER_COALESCE` (default: true)
+- `SNIES_SCHEDULER_MAX_INSTANCES` (default: 1)
+- `SNIES_STAGING_VALIDATION_STRICT` (default: true, detiene carga si faltan columnas del contrato)
+
+Ejemplo de cron equivalente por defecto: 1 de enero y 1 de julio a las 02:00 (UTC).
+
 ### 1. Ingesta (descarga de Excel)
 
 Desde la **raíz del proyecto** (para que `src` sea importable):
@@ -121,6 +150,27 @@ python src/pipeline/run_transformation.py
 - Lee todos los `.csv` en `staging_csv/` (si existen). Si no hay CSVs, cae a leer Excels en `descargas/`.
 - Limpia columnas, estandariza nombres y tipos.
 - Carga cada dataset en una tabla PostgreSQL `snies_<tipo>` (ej: `snies_docentes`).
+- En `run_pipeline.py` se ejecuta validación de staging contra contrato canónico antes de la carga.
+
+### Validación staging manual
+
+Puedes correr validación aislada (contra un año de contrato específico):
+
+```bash
+python src/pipeline/run_validate_staging.py 2024
+```
+
+Si no envías año, usa `2024` por defecto.
+
+## Calidad de código
+
+Comandos recomendados:
+
+```bash
+ruff check .
+ruff format .
+pytest -q
+```
 
 ## Mapeo de carpetas (título → carpeta)
 
@@ -147,3 +197,34 @@ python src/pipeline/run_transformation.py
 ## Frecuencia recomendada
 
 La **ingesta** está pensada para ejecutarse **cada 6 meses**; el sistema evita duplicados y solo descarga recursos nuevos o no descargados (`download = 0`). La **transformación** puede ejecutarse cada vez que se añadan nuevos archivos o se quiera refrescar las tablas analíticas.
+
+## Despliegue sugerido en Linux (systemd)
+
+Ejemplo de servicio para mantener el scheduler activo:
+
+```ini
+[Unit]
+Description=SNIES Scheduler Service
+After=network.target
+
+[Service]
+Type=simple
+WorkingDirectory=/opt/snies-data-pipeline
+ExecStart=/opt/snies-data-pipeline/.venv/bin/python src/pipeline/run_scheduler.py
+Restart=always
+RestartSec=10
+User=snies
+Environment=PYTHONUNBUFFERED=1
+
+[Install]
+WantedBy=multi-user.target
+```
+
+Luego:
+
+```bash
+sudo systemctl daemon-reload
+sudo systemctl enable snies-scheduler
+sudo systemctl start snies-scheduler
+sudo systemctl status snies-scheduler
+```
