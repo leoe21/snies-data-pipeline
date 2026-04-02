@@ -21,6 +21,7 @@ snies-data-pipeline/
 ├── logs/                 # Logs de ingesta y transformación
 ├── alembic.ini           # Configuración de Alembic
 ├── .env.example         # Plantilla de variables (copiar a .env con credenciales)
+├── scripts/              # Utilidades de despliegue (p. ej. snies_operate.sh)
 ├── .gitignore
 ├── requirements.txt
 └── README.md
@@ -78,6 +79,29 @@ Comandos útiles:
 - `alembic revision --autogenerate -m "descripción"` — generar migración a partir de `src.database.models`
 
 Si no ejecutas Alembic, la ingesta sigue creando la tabla con `CREATE TABLE IF NOT EXISTS` como respaldo.
+
+### Script de operación (Linux / Git Bash)
+
+`alembic upgrade head` solo aplica migraciones **pendientes**; no hace falta detectar manualmente el estado. El script `scripts/snies_operate.sh` encadena instalación de dependencias, migraciones y pipeline (opcional).
+
+Desde la raíz del proyecto, con `.env` ya configurado (Python lo lee vía `dotenv`; no hace falta `export` manual):
+
+```bash
+chmod +x scripts/snies_operate.sh
+./scripts/snies_operate.sh
+```
+
+Variantes:
+
+```bash
+./scripts/snies_operate.sh --migrate-only   # pip (si no usas --no-install) + alembic upgrade head
+./scripts/snies_operate.sh --no-install     # omitir pip install
+./scripts/snies_operate.sh --no-pipeline    # migraciones sin ejecutar run_pipeline
+./scripts/snies_operate.sh --tests          # tras migraciones, pytest -q
+./scripts/snies_operate.sh --help
+```
+
+Si existe `.venv`, el script la activa automáticamente. Variable opcional: `SNIES_PYTHON` para forzar el intérprete.
 
 ## Ejecución
 
