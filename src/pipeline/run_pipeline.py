@@ -29,7 +29,11 @@ from src.transformation.load_docentes_db import load_docentes_unified_to_db
 from src.transformation.load_administrativos_db import load_administrativos_unified_to_db
 from src.transformation.load_graduados_db import load_graduados_unified_to_db
 from src.utils.logger import setup_logger, get_logger
-from src.config import PROJECT_ROOT, SNIES_STAGING_VALIDATION_STRICT
+from src.config import (
+    PROJECT_ROOT,
+    SNIES_STAGING_VALIDATION_ABORT_ON_MISSING,
+    SNIES_STAGING_VALIDATION_STRICT,
+)
 
 
 DATASET_SHEETS = (
@@ -159,19 +163,28 @@ def main() -> None:
             len(extra_problems),
         )
         if extra_problems:
-            logger.warning(
+            log_fn = logger.error if SNIES_STAGING_VALIDATION_STRICT else logger.warning
+            log_fn(
                 "Se detectaron columnas extra en %d archivos (se registran para seguimiento).",
                 len(extra_problems),
             )
-        if missing_problems and SNIES_STAGING_VALIDATION_STRICT:
+        if missing_problems:
+            # Los años viejos suelen no traer todas las columnas del contrato canónico;
+            # los loaders unificados rellenan con NA. Solo abortar si se pide explícitamente.
             sample = "\n - " + "\n - ".join(
                 f"{Path(r.file).name}: {len(r.missing_columns)} faltantes"
                 for r in missing_problems[:10]
             )
-            raise ValueError(
-                "Validación staging falló: hay columnas faltantes respecto al contrato. "
-                f"Archivos afectados (muestra):{sample}"
+            log_fn = logger.error if SNIES_STAGING_VALIDATION_STRICT else logger.warning
+            log_fn(
+                "Validación staging: columnas faltantes vs contrato (esperable en históricos; muestra):%s",
+                sample,
             )
+            if SNIES_STAGING_VALIDATION_ABORT_ON_MISSING:
+                raise ValueError(
+                    "Validación staging abortada: SNIES_STAGING_VALIDATION_ABORT_ON_MISSING=true. "
+                    f"Archivos afectados (muestra):{sample}"
+                )
 
         logger.info("Inicio pipeline: load analítico (staging -> snies_matriculados).")
         load_matriculados_unified_to_db()

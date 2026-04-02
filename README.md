@@ -114,7 +114,8 @@ Variables de entorno de scheduler (ver `.env.example`):
 - `SNIES_SCHEDULER_MISFIRE_GRACE_SECONDS` (default: 86400)
 - `SNIES_SCHEDULER_COALESCE` (default: true)
 - `SNIES_SCHEDULER_MAX_INSTANCES` (default: 1)
-- `SNIES_STAGING_VALIDATION_STRICT` (default: true, detiene carga si faltan columnas del contrato)
+- `SNIES_STAGING_VALIDATION_STRICT` (default: false, si true registra hallazgos como ERROR en log)
+- `SNIES_STAGING_VALIDATION_ABORT_ON_MISSING` (default: false, si true detiene el pipeline ante columnas faltantes vs contrato; los históricos suelen dispararlo)
 
 Ejemplo de cron equivalente por defecto: 1 de enero y 1 de julio a las 02:00 (UTC).
 

@@ -93,7 +93,10 @@ SNIES_SCHEDULER_COALESCE = _env_bool("SNIES_SCHEDULER_COALESCE", True)
 SNIES_SCHEDULER_MAX_INSTANCES = _env_int("SNIES_SCHEDULER_MAX_INSTANCES", 1)
 
 # Guardrails de validación pre-carga.
-SNIES_STAGING_VALIDATION_STRICT = _env_bool("SNIES_STAGING_VALIDATION_STRICT", True)
+# Si true, eleva a ERROR los hallazgos de validación (sigue sin abortar salvo ABORT).
+SNIES_STAGING_VALIDATION_STRICT = _env_bool("SNIES_STAGING_VALIDATION_STRICT", False)
+# Si true, detiene el pipeline cuando hay columnas faltantes vs contrato (históricos suelen fallar).
+SNIES_STAGING_VALIDATION_ABORT_ON_MISSING = _env_bool("SNIES_STAGING_VALIDATION_ABORT_ON_MISSING", False)
 
 def get_connection_string() -> str:
     return (
